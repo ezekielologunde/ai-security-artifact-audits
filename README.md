@@ -1,6 +1,6 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 27 · 28 November 2026
+Ezekiel Ologunde · Collection version 28 · 28 November 2026
 
 Twelve bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
@@ -77,3 +77,5 @@ Version25 adds the separately clean-replayed process-exit qualification and its 
 Version 26 adds the [SABER judge-failure supplement](supplements/P04-SABER-judge-failure), with five mocked and six loopback HTTP controls plus a complete 716-record cohort recount. Native failure defaults can become counted justified refusals without backfill, but the selected cohort has zero explicit fallback markers and all 17 summary fields reproduce. The 756-member archive clean-replays offline. All 14 report PDFs (60 pages) and all previous reproduction files remain byte-identical; no new paper or external preprint-server submission is claimed.
 
 Version 27 adds the MandateKit usage-domain case study, source ZIP and 87-member clean replay. All previous 14 report PDFs, four technical supplements and reproduction files retain their bytes. The collection now has 15 reports totaling 64 PDF pages. No external preprint-server submission occurred; P12 remains prepared and held.
+
+Version28 adds the [P08 native in-toto manifest baseline](supplements/P08-intoto-manifest-baseline), a75-member offline replay package for five tiny signed-pipeline conditions. It qualifies an existing mechanism, not a new defense or formal training proof. All15 report PDFs/64 pages and earlier scientific artifacts remain unchanged. This Windows x64 CPython3.12 replay preserves all74 input members and matches five recorded stable results. No new paper or external preprint-server submission is claimed.

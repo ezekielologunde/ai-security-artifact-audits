@@ -1,0 +1,92 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public baseline reproducibility supplement; no new paper",
+  "archive_sha256": "7379407687c1ec4bfa3d37c5a1a100bc04517c622f9b8899a5cb69e9d38e2ba8",
+  "archive_members": 75,
+  "manifest_entries": 74,
+  "conditions": 5,
+  "evidence_assertions": 48,
+  "dependency_wheels": 10,
+  "clean_replay": {
+    "commands": [
+      {
+        "label": "offline-install",
+        "args": [
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\replay-runtime\\Scripts\\python.exe",
+          "-m",
+          "pip",
+          "install",
+          "--no-index",
+          "--no-deps",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\attrs-26.1.0-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\cffi-2.1.1-cp312-cp312-win_amd64.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\cryptography-50.0.2-cp311-abi3-win_amd64.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\in_toto-3.1.0-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\iso8601-2.1.0-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\pathspec-1.1.1-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\pycparser-3.12-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\python_dateutil-4.0.0-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\securesystemslib-1.6.0-py3-none-any.whl",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\wheels\\tzdata-2026.6-py2.py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "native-driver",
+        "args": [
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\replay-runtime\\Scripts\\python.exe",
+          "-I",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\run_intoto_pipeline_20261127.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "saved-evidence-verifier",
+        "args": [
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\replay-runtime\\Scripts\\python.exe",
+          "-I",
+          "C:\\Users\\Ezekiel\\Documents\\AI Security Research\\P08-training-integrity\\work\\intoto-clean-replay-20261129\\verify_intoto_pipeline_20261127.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "conditions": [
+      {
+        "id": "honest",
+        "stable_fields_match": true,
+        "exception_type_matches": true
+      },
+      {
+        "id": "intermediate-tamper",
+        "stable_fields_match": true,
+        "exception_type_matches": true
+      },
+      {
+        "id": "final-tamper",
+        "stable_fields_match": true,
+        "exception_type_matches": true
+      },
+      {
+        "id": "unauthorized-signer",
+        "stable_fields_match": true,
+        "exception_type_matches": true
+      },
+      {
+        "id": "authorized-upstream-edit",
+        "stable_fields_match": true,
+        "exception_type_matches": true
+      }
+    ],
+    "source_hashes_match": true,
+    "packaged_inputs": 74,
+    "all_packaged_inputs_unchanged": true,
+    "evidence_assertions": 48,
+    "scope": "Five same-runtime offline repetitions. Fresh random signer keys/layout expiry/paths and native timing vary; compare stable artifact hashes, model values, acceptance and exception classes. Not independent replication, extra attack incidents or data-origin/semantic assurance."
+  },
+  "platform": "Windows x64 CPython3.12",
+  "independent_replication": false,
+  "external_preprint_server_submission": false,
+  "new_real_model_calls": 0,
+  "report_pdf_changes": 0
+}

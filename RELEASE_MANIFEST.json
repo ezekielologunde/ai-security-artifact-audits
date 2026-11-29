@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "date": "2026-11-28",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -242,6 +242,18 @@
       "paper_revised": false,
       "real_inference_models": 0,
       "natural_fallback_markers": 0
+    },
+    {
+      "id": "P08-intoto-manifest-baseline",
+      "path": "supplements/P08-intoto-manifest-baseline",
+      "status": "Public baseline reproducibility supplement; no new paper",
+      "archive_sha256": "7379407687c1ec4bfa3d37c5a1a100bc04517c622f9b8899a5cb69e9d38e2ba8",
+      "archive_members": 75,
+      "manifest_entries": 74,
+      "conditions": 5,
+      "clean_replay_verified": true,
+      "paper_revised": false,
+      "real_inference_models": 0
     }
   ],
   "upstream_raw_data_included": true,
@@ -261,5 +273,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "MandateKit custom-ID/shared-usage-state case study and clean replay"
+  "latest_addition": "P08 native in-toto manifest baseline offline replay supplement; no new paper"
 }
