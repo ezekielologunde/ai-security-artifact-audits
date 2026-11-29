@@ -27,3 +27,5 @@ The source ZIP requires a standard installed acmart class; no class is bundled.
 CLEAN_RELEASE_REHEARSAL.json is the preserved historical experiment/package receipt.
 LITERATURE_REVISION.json identifies this revision's equivalence checks. GitHub
 publication is not ACM acceptance or an external preprint-server submission.
+
+Publication metadata update,29 November2026: the PDF and matching Overleaf source include the author affiliation, Independent researcher, Boston, USA. SABench also replaces stale pre-licensing wording with the existing author-selected rights. Scientific text, methods, abstract, tables, results, citations and all reproduction files remain unchanged. Original dated verification receipts describe earlier versions; PUBLICATION_METADATA.json records this revision. No experiment or external submission accompanies it.

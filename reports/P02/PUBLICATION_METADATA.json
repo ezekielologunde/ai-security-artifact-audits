@@ -1,0 +1,24 @@
+{
+  "study": "P02",
+  "public_pdf": "reports/P02/model_consistency_preliminary_study.pdf",
+  "old_pdf_sha256": "34c173229458dbc75b873ba308809433e5b9353c4d2767c74a8db1da899e691e",
+  "old_source_zip_sha256": "8741efbbdd42f694ec6f106498fca4921c24efff62ee23e8eaa2d109b74862c1",
+  "new_pdf_sha256": "bcb4b83598eeabc6f7aff698a15dcc39853c7a33d79aa6f74b3de67dd31ab7ba",
+  "new_source_zip_sha256": "510b0720ea00fa5ace7458849b4ab35316901432908f6a12b787a15cc9edd7bc",
+  "pages": 7,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [],
+  "other_source_zip_members_unchanged": [
+    "README.txt",
+    "LICENSE_REPORT.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 14,
+  "external_preprint_server_submission": false,
+  "p12_submission_hold_unchanged": true
+}

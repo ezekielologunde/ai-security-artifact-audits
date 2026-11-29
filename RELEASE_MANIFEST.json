@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "date": "2026-11-29",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -72,7 +72,7 @@
     {
       "study": "P02",
       "report": "reports/P02/model_consistency_preliminary_study.pdf",
-      "pdf_sha256": "34c173229458dbc75b873ba308809433e5b9353c4d2767c74a8db1da899e691e",
+      "pdf_sha256": "bcb4b83598eeabc6f7aff698a15dcc39853c7a33d79aa6f74b3de67dd31ab7ba",
       "status": "existing preliminary study; controlled-only public reproduction; not peer reviewed",
       "independent_review_complete": false,
       "natural_case_accuracy_established": false,
@@ -80,7 +80,8 @@
       "publication_revision": "2026-11-22 literature-only direct-comparator update",
       "new_experiment_runs_for_revision": 0,
       "scientific_outcomes_changed": false,
-      "reproduction_members_unchanged": 14
+      "reproduction_members_unchanged": 14,
+      "publication_metadata_revision": "2026-11-29: author affiliation and authored licence wording only"
     },
     {
       "study": "P01",
@@ -118,11 +119,14 @@
       "study": "SABench-correspondence",
       "shared_topic": "P06",
       "report": "reports/SABench-correspondence/sabench_replay_correspondence.pdf",
-      "pdf_sha256": "c218ce08ef0054ad07c257ad836c593263878990e408453fdf8088250dba0c6c",
+      "pdf_sha256": "2a613dbc05db02842f94826a40645b0cd41cabc6d92ec533d4d2fb9f3d1cce50",
       "pages": 2,
       "status": "bounded artifact correspondence report; not peer reviewed",
       "independent_review_complete": false,
-      "bundled_upstream_records": "MIT code and CC BY 4.0 synthetic traces/tasks; notices preserved"
+      "bundled_upstream_records": "MIT code and CC BY 4.0 synthetic traces/tasks; notices preserved",
+      "publication_metadata_revision": "2026-11-29: author affiliation and authored licence wording only",
+      "scientific_outcomes_changed": false,
+      "reproduction_members_unchanged": 2239
     },
     {
       "study": "P22-Rego-oracles",
@@ -289,5 +293,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "Publication-only affiliation/availability correction in four early reports; no new experiments"
+  "latest_addition": "Publication-only P02/SABench affiliation and stale SABench authored-licence wording correction"
 }

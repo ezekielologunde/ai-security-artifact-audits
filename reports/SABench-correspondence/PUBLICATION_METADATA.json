@@ -1,0 +1,28 @@
+{
+  "study": "SABench-correspondence",
+  "public_pdf": "reports/SABench-correspondence/sabench_replay_correspondence.pdf",
+  "old_pdf_sha256": "c218ce08ef0054ad07c257ad836c593263878990e408453fdf8088250dba0c6c",
+  "old_source_zip_sha256": "ff2e852e1b350d83044acb35ea445c8878f86da78449e7a4bacc967608282281",
+  "new_pdf_sha256": "2a613dbc05db02842f94826a40645b0cd41cabc6d92ec533d4d2fb9f3d1cce50",
+  "new_source_zip_sha256": "199857a035eb743306684e2019e2c587c361049c30f02dbf3e7f0b35cfe86a9e",
+  "pages": 2,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [
+    [
+      "No general reuse licence has been assigned to our authored scripts or report.",
+      "Authored scripts are licensed MIT and this report CC BY 4.0, as selected by the author on 21 November 2026; upstream terms remain separate."
+    ]
+  ],
+  "other_source_zip_members_unchanged": [
+    "BUILD.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 2239,
+  "external_preprint_server_submission": false,
+  "p12_submission_hold_unchanged": true
+}
