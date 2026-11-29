@@ -1,0 +1,25 @@
+{
+  "study": "P11-P19",
+  "public_pdf": "reports/P11-P19/model_identity_join_audit.pdf",
+  "old_pdf_sha256": "a4585e4abff26e4ddfebb8bae22383e8351234e3151596144a31336e1c44fd83",
+  "old_source_zip_sha256": "e944a5049e73ccd0af0264dae96aa99332f55cef28764f0f8bf006111e2dc947",
+  "new_pdf_sha256": "657e173be3bbf512064e44b2808c8d538372688c18d09c5dccfe953a0a712a68",
+  "new_source_zip_sha256": "25cb0758876fc5f4131c6affd04828bbeae3dfb7324174db7abdaaea8c50074a",
+  "pages": 2,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [],
+  "other_source_zip_members_unchanged": [
+    "BUILD.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "visual_scope": "Both final pages inspected in rendered side-by-side spread; legible affiliation, tables and availability text; existing long-identifier compile warnings retained.",
+  "date": "2026-11-29",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 25,
+  "external_preprint_server_submission": false,
+  "scope": "Author affiliation and current public artifact availability; results/methods/tables/abstract/citations/protocols unchanged. Existing long-identifier overfull-box and fontconfig compile warnings retained, with rendered pages visually checked for readability."
+}

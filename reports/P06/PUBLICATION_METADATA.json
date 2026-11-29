@@ -1,0 +1,30 @@
+{
+  "study": "P06",
+  "public_pdf": "reports/P06/task_tool_transfer_audit.pdf",
+  "old_pdf_sha256": "f169097a01532d59b4ae6c99378589fbc8e04fcb0b1e9b91b697af0f43d00719",
+  "old_source_zip_sha256": "36f95232120a9f17020153a48521831eae317a6c7767e9ab81f659d11f819816",
+  "new_pdf_sha256": "17e15f41e7248071099d23339347dbac56c841dd07ddcdbae692905de1ee07c3",
+  "new_source_zip_sha256": "adade6b0a4923ae48f7a1187cd4e2ddc2bd9d6c651589baca2f198f2a0ff9dba",
+  "pages": 2,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [
+    [
+      "A public release, original neural-baseline replication and independent label review are not yet complete.",
+      "The authored package is public at \\url{https://github.com/ezekielologunde/ai-security-artifact-audits/tree/main/reports/P06}. Original neural-baseline replication and independent label review remain incomplete."
+    ]
+  ],
+  "other_source_zip_members_unchanged": [
+    "BUILD.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "visual_scope": "Both final pages inspected in rendered side-by-side spread; legible affiliation, tables and availability text; existing long-identifier compile warnings retained.",
+  "date": "2026-11-29",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 34,
+  "external_preprint_server_submission": false,
+  "scope": "Author affiliation and current public artifact availability; results/methods/tables/abstract/citations/protocols unchanged. Existing long-identifier overfull-box and fontconfig compile warnings retained, with rendered pages visually checked for readability."
+}

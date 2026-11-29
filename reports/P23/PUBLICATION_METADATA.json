@@ -1,0 +1,30 @@
+{
+  "study": "P23",
+  "public_pdf": "reports/P23/rag_identity_revocation_audit.pdf",
+  "old_pdf_sha256": "cd09832aaccbc707a53a7f9ea235dece23c2421daf3f33fff0fda789452fdb7f",
+  "old_source_zip_sha256": "2fb63bb5bd895aebd66a224969db776d76a6a20922ee06d427855ae7c904e1ea",
+  "new_pdf_sha256": "a16c1e447dcba3ebf1f70264649fd7db7453b070d08d439b2333089a50fc80e8",
+  "new_source_zip_sha256": "a2d7e1efd49e1b009badab3f3dc70ce70e4e2689d0ed8cab26d5c94f7d1bac91",
+  "pages": 2,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [
+    [
+      "Independent human assessment, author contact, public submission and peer review have not occurred.",
+      "The authored package is public at \\url{https://github.com/ezekielologunde/ai-security-artifact-audits/tree/main/reports/P23}. No independent human assessment, author contact or external preprint-server submission is claimed."
+    ]
+  ],
+  "other_source_zip_members_unchanged": [
+    "BUILD.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "visual_scope": "Both final pages inspected in rendered side-by-side spread; legible affiliation, tables and availability text; existing long-identifier compile warnings retained.",
+  "date": "2026-11-29",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 23,
+  "external_preprint_server_submission": false,
+  "scope": "Author affiliation and current public artifact availability; results/methods/tables/abstract/citations/protocols unchanged. Existing long-identifier overfull-box and fontconfig compile warnings retained, with rendered pages visually checked for readability."
+}

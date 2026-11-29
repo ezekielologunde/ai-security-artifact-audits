@@ -1,0 +1,30 @@
+{
+  "study": "P03",
+  "public_pdf": "reports/P03/shadow_ai_dataset_audit.pdf",
+  "old_pdf_sha256": "e352441f3203f77f1e90166adee53bbf32f15bf94c5b6bb7dcfbb3b061c63019",
+  "old_source_zip_sha256": "4e9e2cfc518a53a95645f7fe7418ef269d10b97f21b1222584cb224dcca844a1",
+  "new_pdf_sha256": "0a0106e48c0ed5e886ebb35a749db7c26f48ff61b5877afbe6ff1dcec466ffd9",
+  "new_source_zip_sha256": "d71018bfa9576e29e734894cb8a3d6cd6cdaf6d75030c98555e1a8d8f64a84be",
+  "pages": 2,
+  "scientific_source_preserved_except_explicit_metadata": true,
+  "normalized_source_identity_restored_by_reversing_whitelisted_edits": true,
+  "availability_replacements": [
+    [
+      "We retain original source/generated exports locally and prepare an authored-code/results package with acquisition instructions, rather than assigning new terms to third-party material. A public artifact archive has not yet been released.",
+      "Original source/generated exports remain local. The public authored-code/results package provides acquisition instructions at \\url{https://github.com/ezekielologunde/ai-security-artifact-audits/tree/main/reports/P03}; it assigns no new terms to third-party material."
+    ]
+  ],
+  "other_source_zip_members_unchanged": [
+    "BUILD.txt"
+  ],
+  "all_pages_visually_inspected": true,
+  "visual_scope": "Both final pages inspected in rendered side-by-side spread; legible affiliation, tables and availability text; existing long-identifier compile warnings retained.",
+  "date": "2026-11-29",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "new_experiment_runs": 0,
+  "scientific_outcomes_changed": false,
+  "reproduction_members_unchanged": 21,
+  "external_preprint_server_submission": false,
+  "scope": "Author affiliation and current public artifact availability; results/methods/tables/abstract/citations/protocols unchanged. Existing long-identifier overfull-box and fontconfig compile warnings retained, with rendered pages visually checked for readability."
+}

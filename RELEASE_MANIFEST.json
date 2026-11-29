@@ -1,35 +1,51 @@
 {
-  "version": 28,
-  "date": "2026-11-28",
+  "version": 29,
+  "date": "2026-11-29",
   "author": "Ezekiel Ologunde",
   "reports": [
     {
       "study": "P03",
       "report": "reports/P03/shadow_ai_dataset_audit.pdf",
-      "pdf_sha256": "e352441f3203f77f1e90166adee53bbf32f15bf94c5b6bb7dcfbb3b061c63019",
+      "pdf_sha256": "0a0106e48c0ed5e886ebb35a749db7c26f48ff61b5877afbe6ff1dcec466ffd9",
       "status": "preliminary technical report; not peer reviewed",
-      "independent_review_complete": false
+      "independent_review_complete": false,
+      "pages": 2,
+      "publication_metadata_revision": "2026-11-29: affiliation and artifact availability only",
+      "scientific_text_unchanged_except_publication_metadata": true,
+      "reproduction_members_unchanged": 21
     },
     {
       "study": "P06",
       "report": "reports/P06/task_tool_transfer_audit.pdf",
-      "pdf_sha256": "f169097a01532d59b4ae6c99378589fbc8e04fcb0b1e9b91b697af0f43d00719",
+      "pdf_sha256": "17e15f41e7248071099d23339347dbac56c841dd07ddcdbae692905de1ee07c3",
       "status": "preliminary technical report; not peer reviewed",
-      "independent_review_complete": false
+      "independent_review_complete": false,
+      "pages": 2,
+      "publication_metadata_revision": "2026-11-29: affiliation and artifact availability only",
+      "scientific_text_unchanged_except_publication_metadata": true,
+      "reproduction_members_unchanged": 34
     },
     {
       "study": "P11-P19",
       "report": "reports/P11-P19/model_identity_join_audit.pdf",
-      "pdf_sha256": "a4585e4abff26e4ddfebb8bae22383e8351234e3151596144a31336e1c44fd83",
+      "pdf_sha256": "657e173be3bbf512064e44b2808c8d538372688c18d09c5dccfe953a0a712a68",
       "status": "preliminary technical report; not peer reviewed",
-      "independent_review_complete": false
+      "independent_review_complete": false,
+      "pages": 2,
+      "publication_metadata_revision": "2026-11-29: affiliation and artifact availability only",
+      "scientific_text_unchanged_except_publication_metadata": true,
+      "reproduction_members_unchanged": 25
     },
     {
       "study": "P23",
       "report": "reports/P23/rag_identity_revocation_audit.pdf",
-      "pdf_sha256": "cd09832aaccbc707a53a7f9ea235dece23c2421daf3f33fff0fda789452fdb7f",
+      "pdf_sha256": "a16c1e447dcba3ebf1f70264649fd7db7453b070d08d439b2333089a50fc80e8",
       "status": "preliminary technical report; not peer reviewed",
-      "independent_review_complete": false
+      "independent_review_complete": false,
+      "pages": 2,
+      "publication_metadata_revision": "2026-11-29: affiliation and artifact availability only",
+      "scientific_text_unchanged_except_publication_metadata": true,
+      "reproduction_members_unchanged": 23
     },
     {
       "study": "P04",
@@ -273,5 +289,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "P08 native in-toto manifest baseline offline replay supplement; no new paper"
+  "latest_addition": "Publication-only affiliation/availability correction in four early reports; no new experiments"
 }
