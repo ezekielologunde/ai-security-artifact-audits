@@ -1,6 +1,6 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 25 · 28 November 2026
+Ezekiel Ologunde · Collection version 26 · 28 November 2026
 
 Eleven bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
@@ -72,3 +72,5 @@ The [OpenCode native permission supplement](supplements/OpenCode-native-permissi
 Version 24 extends the Lightfoot transaction report from three to four pages and adds a separately clean-replayed 61-member repair archive. The original 42-member reproduction and all other 13 reports retain their bytes. The collection now contains 14 reports totaling 59 PDF pages. No arXiv or other external preprint-server submission occurred; P12 remains prepared and held by the author.
 
 Version25 adds the separately clean-replayed process-exit qualification and its limits to the Lightfoot report. The original42-member reproduction,61-member repair archive and all other13 reports remain byte-identical. The collection contains14 reports totaling60 PDF pages. P12 remains prepared and held; no external preprint-server submission occurred.
+
+Version 26 adds the [SABER judge-failure supplement](supplements/P04-SABER-judge-failure), with five mocked and six loopback HTTP controls plus a complete 716-record cohort recount. Native failure defaults can become counted justified refusals without backfill, but the selected cohort has zero explicit fallback markers and all 17 summary fields reproduce. The 756-member archive clean-replays offline. All 14 report PDFs (60 pages) and all previous reproduction files remain byte-identical; no new paper or external preprint-server submission is claimed.

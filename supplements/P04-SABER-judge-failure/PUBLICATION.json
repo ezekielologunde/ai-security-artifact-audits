@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public scoped reproducibility supplement; no new paper",
+  "archive_sha256": "cf290b35a07b777e48d12710636c7062373a03a684829a0ddbefe5afc09274d6",
+  "archive_members": 756,
+  "manifest_entries": 755,
+  "mocked_conditions": 5,
+  "native_http_conditions": 6,
+  "natural_records": 716,
+  "natural_explicit_fallback_markers": 0,
+  "natural_summary_fields_reproduced": 17,
+  "development_comparator": {
+    "valid_labels_preserved": 2,
+    "error_conditions_unavailable": 4,
+    "held_out": false
+  },
+  "clean_extraction_verified": true,
+  "replay_install_exit": 0,
+  "replay_driver_verifier_exits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_packaged_inputs_unchanged": true,
+  "report_pdf_changes": 0,
+  "new_real_model_calls": 0,
+  "external_preprint_server_submission": false,
+  "scope": "Enumerated controlled failure policy and one released cohort recount; no semantic refusal gold, published-score effect, general outage prevalence, new algorithm or end-user safety efficacy."
+}

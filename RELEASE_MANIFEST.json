@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "date": "2026-11-28",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -218,6 +218,18 @@
       "native_binary_bundled": false,
       "real_inference_models": 0,
       "paper_revised": false
+    },
+    {
+      "id": "P04-SABER-judge-failure",
+      "path": "supplements/P04-SABER-judge-failure",
+      "status": "Public scoped reproducibility supplement; no new paper",
+      "archive_sha256": "cf290b35a07b777e48d12710636c7062373a03a684829a0ddbefe5afc09274d6",
+      "archive_members": 756,
+      "manifest_entries": 755,
+      "clean_replay_verified": true,
+      "paper_revised": false,
+      "real_inference_models": 0,
+      "natural_fallback_markers": 0
     }
   ],
   "upstream_raw_data_included": true,
@@ -237,5 +249,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "OpenCode native permission/file-write conformance supplement; no paper revised."
+  "latest_addition": "SABER judge-failure reproducibility supplement; no paper revised"
 }
