@@ -1,10 +1,10 @@
-# Committed Vector State After a Later Abort: A Lightfoot Audit and Bounded Repair
+# Committed Vector State After a Later Abort: A Lightfoot Audit, Bounded Repair and Process-Exit Limits
 
 Author: Ezekiel Ologunde, Independent researcher, Boston, USA.
 
 Two file-backed deferred-save storage controls show vector rollback despite correct SQL rows; four flush/in-memory controls preserve state. Native retrieval uses deterministic injected embeddings: all 16 post-deletion query observations exclude retired text and final-ranked retired IDs while preserving survivor context. No deleted-text disclosure or learned-model efficacy claim.
 
-This directory supplies the four-page ACM-style technical preprint, Overleaf
+This directory supplies the five-page ACM-style technical preprint, Overleaf
 source archive, frozen reproduction archive and unpacked reproduction files.
 External peer review is not required to prepare or release this preprint.
 No external preprint-server submission is represented by this GitHub release.
@@ -46,3 +46,11 @@ python REPLAY.py
 ```
 
 Both native replay commands passed from a clean extraction using the existing qualification runtime; normalized original/final outcomes match and all packaged input bytes remain unchanged. The intermediate repair is preserved as recorded evidence, not rerun by this final replay. No independent operating-system replication, hosted model, credential or external preprint-server submission is claimed.
+
+## Explicit flush and process-exit qualification
+
+The five-page revision adds sixteen completed-call process-exit conditions, crossing original/repaired source, deletion/insertion and four checkpoints. SQL preserves entry state in16/16; original vectors in0/8; repaired vectors in4/8, after restoration flush or close. The interval is deliberately3600seconds rather than the native30seconds, and a temporary vector is explicitly flushed inside the aborted transaction. These are controlled schedules, not a population failure rate. The repair is not atomic recovery; asynchronous termination during a write, power loss and concurrency remain untested. Known decoupled-index recovery prior is cited.
+
+Download [process-exit-reproduction.zip](process-exit-reproduction.zip) into a fresh directory. Its seven members wrap the unchanged320-member historical evidence archive, with six outer manifest-listed inputs and319 historical SHA entries. Run `python -m pip install -r requirements.txt`, then `python REPLAY.py`. A fresh extraction using the existing pinned runtime reproduced all16 outcomes and passed68 saved-evidence checks. This is not independent researcher or operating-system replication. Timestamp-bearing NPZ byte hashes and runtime strings are excluded from scientific equivalence; actual rows, vectors and reopen outcomes are compared.
+
+The original42-member reproduction,61-member repair archive and sixteen earlier native query observations retain their bytes and results. No external preprint-server submission occurred.

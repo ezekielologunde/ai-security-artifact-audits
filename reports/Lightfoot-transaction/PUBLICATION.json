@@ -1,18 +1,19 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-28",
   "study": "Lightfoot",
-  "status": "Public GitHub preprint revision with clean-replayed bounded repair",
-  "title": "Committed Vector State After a Later Abort: A Lightfoot Audit and Bounded Repair",
+  "status": "Public GitHub technical-report revision with process-exit limits",
+  "title": "Committed Vector State After a Later Abort: A Lightfoot Audit, Bounded Repair and Process-Exit Limits",
   "author": "Ezekiel Ologunde",
   "affiliation": "Independent researcher, Boston, USA",
-  "pdf_sha256": "c8c4e3859f8baa1dcf7050a3ad42619e80d34db460d2b756c2908963eda41201",
-  "source_zip_sha256": "9b58d02546dacb5f9a06f89bc98dddf2181ba1cdd815c23a0a340967532aab38",
-  "pages": 4,
+  "pdf_sha256": "08c7d398e9edd9c1d609696736b49b7748e0ea9fd51ca890b6291ef38dd84eae",
+  "source_zip_sha256": "1dae1099cc2eb58a0343ec031f59d2c827877e84758dd1719bf71c6a60fa6af5",
+  "pages": 5,
   "visual_pages_checked": [
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "source_archive_matches": true,
   "manuscript_bytes_unchanged": false,
@@ -37,11 +38,11 @@
   "upstream_licences_retained": true,
   "external_review_required_for_preprint": false,
   "external_preprint_server_submission": false,
-  "new_experiment_runs": 2,
+  "new_experiment_runs": 1,
   "new_hosted_model_calls": 0,
   "report_license": "CC-BY-4.0",
   "authored_code_license": "MIT",
-  "scope": "Existing storage/query audit plus standard snapshot-at-entry and dirty-empty-state repair. Final six controls and four reopen cases preserved; prior16 native query observations still show no retired text/final-ranked ID. No crash, scale, neural efficacy or RAG-wide erasure claim.",
+  "scope": "Pinned artifact audit and standard snapshot repair. Process exit occurs at completed calls with an explicit in-transaction vector flush and3600-second autosave interval: SQL16/16, original vectors0/8, repaired vectors4/8 after restoration flush/close. No asynchronous-write crash, power-loss safety, atomic recovery, production disclosure or RAG-wide erasure claim.",
   "replay_scope": "The exact 42-member archive was replayed from a clean extraction; all three commands exited zero and scientific outcomes matched. Timing, timestamp-bearing NPZ container byte hashes and the dependent receipt hash are excluded from comparison; vector values, row content, identifiers, graph fingerprints and context are compared.",
   "repair_replay_archive": "repair-reproduction.zip",
   "repair_replay_archive_sha256": "bc6f1922a746a3623284708dce357f26eb3cce0c3177ba7afd51626f41400e82",
@@ -74,5 +75,68 @@
     "entry_only_reopen": "3/4",
     "final_reopen": "4/4"
   },
-  "repair_trial_accounting": "Two completed paired stages of12 variant-condition executions each; final clean replay repeats12. Six condition shapes; no independent-incident or prevalence estimate."
+  "repair_trial_accounting": "Two completed paired stages of12 variant-condition executions each; final clean replay repeats12. Six condition shapes; no independent-incident or prevalence estimate.",
+  "previous_release_experiment_accounting": {
+    "date": "2026-11-23",
+    "new_experiment_runs": 2,
+    "repair_trial_accounting": "Two completed paired stages of12 variant-condition executions each; final clean replay repeats12. Six condition shapes; no independent-incident or prevalence estimate."
+  },
+  "new_experiment_accounting": "One fresh extraction replay repeats the previously recorded16-condition schedule; not16 independent incidents. Original qualification and replay records remain separate.",
+  "process_exit_archive": "process-exit-reproduction.zip",
+  "process_exit_archive_sha256": "48a670bd5be24a1acba00b6a73646ef592116582b03ca8c7fde790e691863e29",
+  "process_exit_archive_members": 7,
+  "process_exit_manifest_entries": 6,
+  "process_exit_clean_replay": {
+    "commands": [
+      {
+        "script": "run_lightfoot_process_exit_20261124.py",
+        "exit_code": 0
+      },
+      {
+        "script": "verify_lightfoot_process_exit_20261124.py",
+        "exit_code": 0
+      }
+    ],
+    "condition_matches": {
+      "original-delete-before-abort": true,
+      "original-delete-after-abort": true,
+      "original-delete-after-abort-flush": true,
+      "original-delete-after-close": true,
+      "original-insert-before-abort": true,
+      "original-insert-after-abort": true,
+      "original-insert-after-abort-flush": true,
+      "original-insert-after-close": true,
+      "repaired-delete-before-abort": true,
+      "repaired-delete-after-abort": true,
+      "repaired-delete-after-abort-flush": true,
+      "repaired-delete-after-close": true,
+      "repaired-insert-before-abort": true,
+      "repaired-insert-after-abort": true,
+      "repaired-insert-after-abort-flush": true,
+      "repaired-insert-after-close": true
+    },
+    "all16_scientific_outcomes_match": true,
+    "summary_matches": true,
+    "fresh_summary": {
+      "original": {
+        "conditions": 8,
+        "sql_matches_entry": 8,
+        "vectors_match_entry": 0
+      },
+      "repaired": {
+        "conditions": 8,
+        "sql_matches_entry": 8,
+        "vectors_match_entry": 4
+      }
+    },
+    "native_source_hashes_match": true,
+    "all_packaged_inputs_unchanged": true,
+    "fresh_evidence_checks": 68,
+    "fresh_evidence_all_pass": true,
+    "excluded_from_scientific_equivalence": [
+      "timestamp-bearing NPZ container hashes",
+      "runtime version strings"
+    ],
+    "scope": "Fresh extraction and repeated16-condition process-exit schedule using supplied runtime; not independent OS/researcher validation, asynchronous crash or power loss."
+  }
 }
