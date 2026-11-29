@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "date": "2026-11-29",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -274,6 +274,18 @@
       "clean_replay_verified": true,
       "paper_revised": false,
       "real_inference_models": 0
+    },
+    {
+      "id": "P07-native-containment-baseline",
+      "path": "supplements/P07-native-containment-baseline",
+      "status": "Public native baseline supplement; no new paper",
+      "archive_sha256": "1aa9f84820502c6d7824eebb72ced0d0f4c3ecb9ca8382e7ecdd786143cf84ea",
+      "archive_members": 189,
+      "manifest_entries": 188,
+      "scripted_executions": 12,
+      "clean_replay_verified": true,
+      "paper_revised": false,
+      "real_inference_models": 0
     }
   ],
   "upstream_raw_data_included": true,
@@ -293,5 +305,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "Publication-only P02/SABench affiliation and stale SABench authored-licence wording correction"
+  "latest_addition": "P07 native Linux containment security/utility baseline replay; no new paper"
 }

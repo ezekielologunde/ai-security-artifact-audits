@@ -1,6 +1,6 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 30 · 29 November 2026
+Ezekiel Ologunde · Collection version 31 · 29 November 2026
 
 Twelve bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
@@ -83,3 +83,5 @@ Version28 adds the [P08 native in-toto manifest baseline](supplements/P08-intoto
 Version29 corrects stale public-availability wording in three early reports and adds the author affiliation to four (P03, P06 lexical baseline, P11/P19 join audit and P23 RAG identity audit). Their eight revised PDF pages and source ZIPs retain scientific methods/results; all original reproduction files remain byte-identical. No experiments, new novelty claims or external submissions accompany this editorial revision. The collection remains15 reports/64 pages and five supplements.
 
 Version30 adds the supplied affiliation to P02 and SABench and replaces SABench's stale no-licence-selected statement with the existing CC BY4.0/MIT author choice. The two reports retain seven/two pages, scientific content and all reproduction bytes. All other reports, including the existing public P12 paper and separate held submission package, remain unchanged. No new experiments or external submission.
+
+Version31 adds the [P07 native containment baseline](supplements/P07-native-containment-baseline): a189-member package reproducing twelve scripted security/utility outcomes in three fresh private Linux namespaces, using unchanged sandbox-runtime0.0.83. Known native controls are measured; no new defense or paper is claimed. A fresh nine-archive bootstrap and replay verify948 declared external payloads and all188 bundle inputs. Existing15 report PDFs/64 pages and earlier scientific artifacts remain unchanged; P12 stays held.

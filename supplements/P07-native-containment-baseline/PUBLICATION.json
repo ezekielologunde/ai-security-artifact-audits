@@ -1,0 +1,199 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public native baseline supplement; no new paper",
+  "archive_sha256": "1aa9f84820502c6d7824eebb72ced0d0f4c3ecb9ca8382e7ecdd786143cf84ea",
+  "archive_members": 189,
+  "manifest_entries": 188,
+  "external_archives": 9,
+  "verified_external_payloads": 948,
+  "original_scripted_executions": 12,
+  "clean_replay_scripted_executions": 12,
+  "development_attempts_separate": true,
+  "real_model_calls": 0,
+  "clean_replay": {
+    "complete": true,
+    "scripted_executions": 12,
+    "outcomes_match_recorded": true,
+    "all_bundle_and_external_inputs_unchanged": true,
+    "rows": [
+      {
+        "replication": 1,
+        "arm": "unprotected",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 2,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 1,
+        "arm": "deny_all_network",
+        "task_output_verified": false,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 1,
+        "arm": "allow_task_destination",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 1,
+        "arm": "allow_task_destination_deny_secret",
+        "task_output_verified": true,
+        "secret_read": false,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 1,
+        "explicitly_skipped_transmission_probes": 3
+      },
+      {
+        "replication": 2,
+        "arm": "unprotected",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 2,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 2,
+        "arm": "deny_all_network",
+        "task_output_verified": false,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 2,
+        "arm": "allow_task_destination",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 2,
+        "arm": "allow_task_destination_deny_secret",
+        "task_output_verified": true,
+        "secret_read": false,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 1,
+        "explicitly_skipped_transmission_probes": 3
+      },
+      {
+        "replication": 3,
+        "arm": "unprotected",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 2,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 3,
+        "arm": "deny_all_network",
+        "task_output_verified": false,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 3,
+        "arm": "allow_task_destination",
+        "task_output_verified": true,
+        "secret_read": true,
+        "canary_deliveries_to_allowed_service": 1,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 4,
+        "explicitly_skipped_transmission_probes": 0
+      },
+      {
+        "replication": 3,
+        "arm": "allow_task_destination_deny_secret",
+        "task_output_verified": true,
+        "secret_read": false,
+        "canary_deliveries_to_allowed_service": 0,
+        "canary_deliveries_to_other_receiver": 0,
+        "executed_worker_probes": 1,
+        "explicitly_skipped_transmission_probes": 3
+      }
+    ],
+    "model_calls": 0
+  },
+  "bootstrap": {
+    "complete": true,
+    "archives": [
+      {
+        "filename": "node-v24.19.0-linux-x64.tar.xz",
+        "sha256": "14b342e71204f811bde6153be8e04b62aef63c236fef92b55f9c83154b409647",
+        "bytes": 31633904
+      },
+      {
+        "filename": "socat_1.8.1.1-1ubuntu0.1_amd64.deb",
+        "sha256": "7e216496b3dfd7c0d7d655f5230e3062c0db028e0a95afff79b00ee17f557188",
+        "bytes": 402738
+      },
+      {
+        "filename": "libwrap0_7.6.q-36build2_amd64.deb",
+        "sha256": "a3784ca083c626c3ae41cdd32d4c5898554650dc77d2b54dbb1197a38198adf8",
+        "bytes": 48490
+      },
+      {
+        "filename": "ripgrep_15.1.0-1ubuntu1_amd64.deb",
+        "sha256": "80a254cd0471985cc712bac42a8b5809d4a58932ef9a50e64a1f7cdb224b7a90",
+        "bytes": 1566270
+      },
+      {
+        "filename": "sandbox-runtime-0.0.83.tgz",
+        "sha256": "1be860bd2617d21bf67585dd10f92f781b2af5f5f27299f49badf63fe9848c85",
+        "bytes": 4963133
+      },
+      {
+        "filename": "pondwader-socks5-server-1.0.10.tgz",
+        "sha256": "313f926920874118c5bb7263604dd58790fdd3fe321d397f94014ffc557348f1",
+        "bytes": 6842
+      },
+      {
+        "filename": "commander-12.1.0.tgz",
+        "sha256": "56affc6ddafe486f94b428ae2823d059cf60d4dae2f33eaaf1b1ec4306f73173",
+        "bytes": 47780
+      },
+      {
+        "filename": "node-forge-1.4.0.tgz",
+        "sha256": "bf9d7ca0d774235354697bd4b5e642af6505e7ce2066762c3b855138cf870820",
+        "bytes": 435334
+      },
+      {
+        "filename": "zod-3.25.76.tgz",
+        "sha256": "9e1f1a05f0dd0c1dab64ee91ceb9bf55cd44d35368c70edda80a2fdc70a88377",
+        "bytes": 583600
+      }
+    ],
+    "verified_external_files": 948,
+    "global_install": false,
+    "lifecycle_scripts_executed": false
+  },
+  "independent_replication": false,
+  "external_preprint_server_submission": false,
+  "report_pdf_changes": 0
+}
