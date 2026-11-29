@@ -1,0 +1,185 @@
+{
+  "repository": "major-matters/mandatekit",
+  "pin": "fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1067,
+      "git_blob_sha1": "50570642d47f77f3f1a59dc3ca2a425f91d96926",
+      "sha256": "3f53702cb120e18a29a489d821a65d62f2f5a3e64506e5fc9ca1ac7aa95d5a47",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17866,
+      "git_blob_sha1": "f27ff1258b4ec6000266fed13fdf94e208a114f5",
+      "sha256": "caf615524a5a1f75701168995674c788b1cc818fcfe8bc10b56142136f3af6b6",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/README.md"
+    },
+    {
+      "path": "python/LICENSE",
+      "bytes": 1067,
+      "git_blob_sha1": "50570642d47f77f3f1a59dc3ca2a425f91d96926",
+      "sha256": "3f53702cb120e18a29a489d821a65d62f2f5a3e64506e5fc9ca1ac7aa95d5a47",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/LICENSE"
+    },
+    {
+      "path": "python/README.md",
+      "bytes": 8494,
+      "git_blob_sha1": "196ee4c8487db534a0d66e1885274978ffda4cab",
+      "sha256": "bc6fcbfb391719ba0ebf290f14ee777df97e735931b59df8c5ba68b5c14fc7cd",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/README.md"
+    },
+    {
+      "path": "python/mandatekit/__init__.py",
+      "bytes": 2214,
+      "git_blob_sha1": "cac9502c88845c8d114099b44529aaeb71f1b5fd",
+      "sha256": "f40080e8b68d43b26b512b4fac342a1b4956dbb70b9367acd70d25037decb689",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/__init__.py"
+    },
+    {
+      "path": "python/mandatekit/__main__.py",
+      "bytes": 48,
+      "git_blob_sha1": "eb53e2f31b2f703ad32ef64b8a41faa3e7d18e08",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/__main__.py"
+    },
+    {
+      "path": "python/mandatekit/canonical.py",
+      "bytes": 2800,
+      "git_blob_sha1": "b1dd6eb9a5097ecc613638df2304af12fe8d33fc",
+      "sha256": "789194b8848004307908e2fcbac2b886ce7879d047c2dd09a141badc9c0f2a71",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/canonical.py"
+    },
+    {
+      "path": "python/mandatekit/cli.py",
+      "bytes": 3667,
+      "git_blob_sha1": "b7ff3e91546be85bd6917c9708636c2256095764",
+      "sha256": "07472d7a35b898cfe07fb1b66d67c237bb60adff06d38e52b783a39529967651",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/cli.py"
+    },
+    {
+      "path": "python/mandatekit/compiler.py",
+      "bytes": 8099,
+      "git_blob_sha1": "cab14adb88a9eb37faf3bd19c057a5be334ddaac",
+      "sha256": "3e1d682a99f98d94ac1b0a30c4e2184e51061839c5b9fd8f4795deedb942f75e",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/compiler.py"
+    },
+    {
+      "path": "python/mandatekit/crosswalk.py",
+      "bytes": 3261,
+      "git_blob_sha1": "cff23702230151edc675854b1294b55f36c1015f",
+      "sha256": "c9b06715799612d2d5824ce36f8f0037aad03c9f14a78fcbe247f7efc92d0794",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/crosswalk.py"
+    },
+    {
+      "path": "python/mandatekit/ed25519.py",
+      "bytes": 4190,
+      "git_blob_sha1": "27c17725cbd0f65fb6146e2ef4049044117566dd",
+      "sha256": "53c7828a743f75218f5b36144176152b2cce463a6ca0788f75c5bf229c25b82d",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/ed25519.py"
+    },
+    {
+      "path": "python/mandatekit/llm.py",
+      "bytes": 5477,
+      "git_blob_sha1": "ec39392508ee68bb4914be34d3315329c9aa0fda",
+      "sha256": "4a7ed66ab85a7f240514225ce76389d19d8d2660cf052f1d793a80caef4ea5f5",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/llm.py"
+    },
+    {
+      "path": "python/mandatekit/mandate.py",
+      "bytes": 26290,
+      "git_blob_sha1": "62f4a0863cbe32ec66ba61b03ff39732b261bc59",
+      "sha256": "77e18528f69baccaf5e0ffc1ded0addb32d98e970cf2f0a93cd9582ed9f3d13b",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/mandate.py"
+    },
+    {
+      "path": "python/mandatekit/mcp.py",
+      "bytes": 9575,
+      "git_blob_sha1": "6b2dd425953b511212786a78d25fdd9c3f605464",
+      "sha256": "ace8ba59d30d6aa758600d7508207be43757bed759e3ca483f1278f292170c1e",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/mcp.py"
+    },
+    {
+      "path": "python/mandatekit/py.typed",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/py.typed"
+    },
+    {
+      "path": "python/mandatekit/signing.py",
+      "bytes": 4185,
+      "git_blob_sha1": "95804dc49ad19e60c1e8515876323bf07a1276e2",
+      "sha256": "1b6f597a4d6d00afea08c5188433f756dbce4319f827f358012a2a5cdecc26cb",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/signing.py"
+    },
+    {
+      "path": "python/mandatekit/store.py",
+      "bytes": 1764,
+      "git_blob_sha1": "fe2d7019101450f0e344f00128971fdc34cd8e7e",
+      "sha256": "9b59acfaf787070a876a5656c95f2d93eb2d43ba4cf7ea7724c883b4cd4a08b4",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/store.py"
+    },
+    {
+      "path": "python/mandatekit/verifier.py",
+      "bytes": 47366,
+      "git_blob_sha1": "8465e82b9b0323babc68ce32ccfd78779f252c3e",
+      "sha256": "0ea9c4567cc07e3ee7522f3781e4e7bb55e51a1200e2d6efd366930fbe18313e",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/mandatekit/verifier.py"
+    },
+    {
+      "path": "python/pyproject.toml",
+      "bytes": 1186,
+      "git_blob_sha1": "62af61e86c7951a88d7f89a3c4fdabae9575d1c0",
+      "sha256": "ec08da6d1964a3edd2455ba0dcb886a2b56fb10f4c7035bb6b14c8b66484770d",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/pyproject.toml"
+    },
+    {
+      "path": "python/tests/smoke_llm.py",
+      "bytes": 4541,
+      "git_blob_sha1": "660cd8118dd288e67d10ee282e13d86cbd8f76b4",
+      "sha256": "c77dd94d0361802a9d15c68b86c139b90f2db9eeab9843866b09a79a434d4007",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/smoke_llm.py"
+    },
+    {
+      "path": "python/tests/test_mandatekit.py",
+      "bytes": 13283,
+      "git_blob_sha1": "380109ec5228d0e606e80e3af56ced6e86e567d8",
+      "sha256": "ed38b36228a04b62375e1cd8900e43d4dc366a824866be966d623d3e6c9f9531",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/test_mandatekit.py"
+    },
+    {
+      "path": "python/tests/test_mcp.py",
+      "bytes": 8459,
+      "git_blob_sha1": "85f07a5f7aa5c41957c75fa22f02eb9a2d6cbd43",
+      "sha256": "f8d19863ac62166f8d01e95cc996d5802447a661413988cfac4f7fbfe0e2e9eb",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/test_mcp.py"
+    },
+    {
+      "path": "python/tests/test_properties.py",
+      "bytes": 8300,
+      "git_blob_sha1": "c491630e3f804827d24ea13a9cb042c84e5594af",
+      "sha256": "c3470427d048e86557932f6d9d97d939e3fecbadd6ca5f9acd858eae1cf3a670",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/test_properties.py"
+    },
+    {
+      "path": "python/tests/test_stepup.py",
+      "bytes": 8961,
+      "git_blob_sha1": "3d9cf215784f3786b28d2b1c1216ed608fbd696f",
+      "sha256": "1b98ea03d46bf494f2fd2bfb74fdb9d12eb0347a138f78b0cbdbc8afeebbe06d",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/test_stepup.py"
+    },
+    {
+      "path": "python/tests/test_v02.py",
+      "bytes": 29456,
+      "git_blob_sha1": "4e7c5cb1169b150562e2c7b36291b85b0a5ef8b1",
+      "sha256": "f79dead94f38a20f11290fe446a1a6f87fcdd92ab5dc9df6d83999436f41d316",
+      "url": "https://raw.githubusercontent.com/major-matters/mandatekit/fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f/python/tests/test_v02.py"
+    }
+  ],
+  "selected_files": 25,
+  "selected_bytes": 221616,
+  "protocol_sha256": "41dbc0d4828c57171a624e80bb687ba79a714614e9b55dc27501ec6a74abfa82",
+  "sdk_executed": false
+}

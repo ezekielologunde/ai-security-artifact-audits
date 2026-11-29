@@ -1,8 +1,8 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 26 · 28 November 2026
+Ezekiel Ologunde · Collection version 27 · 28 November 2026
 
-Eleven bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
+Twelve bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
 | Report | Evidence and scope |
 |---|---|
@@ -20,8 +20,9 @@ Eleven bounded, reproducible audit notes, plus three separately identified exist
 | [LinEra interrupted compaction](reports/LinEra-compaction/linera_compaction_availability_audit.pdf) | Retained objects become unreadable at one core-store interruption boundary; a journal comparator preserves reads in tested cases. No cryptographic break or physical erasure claim. |
 | [Lightfoot transaction boundary](reports/Lightfoot-transaction/lightfoot_transaction_boundary_audit.pdf) | Five-page storage/query audit, bounded repair and process-exit limits. SQL16/16, original vectors0/8, repaired vectors4/8 after restoration flush/close in explicit-flush fixtures. [Seven-member process-exit replay](reports/Lightfoot-transaction/process-exit-reproduction.zip); previous reproduction archives preserved. No crash-atomic recovery or RAG-wide erasure claim. |
 | [RAC compensation adapter replication](reports/RAC-adapter-replication/rac_adapter_replication.pdf) | Replicates known core returned-error behavior and extends it to the unchanged native adapter. Four explicit-error bookkeeping cases, three through that adapter; a status guard reports failure without restoring state. All 21 upstream tests and 16 authored conditions reproduce. |
+| [MandateKit usage domains](reports/MandateKit-usage-domains/mandate_usage_domains_case_study.pdf) | Four-page custom-ID/shared-store integration case. Four native controls and nine development comparisons; root-domain state preserves tested independent admission and ancestor budget. Clean-replayed 87-member archive. No new namespace principle, default UUID collision, production patch or general authority guarantee. |
 
-Each report folder contains its PDF, Overleaf source ZIP, and an unpacked reproduction directory with protocols, results, acquisition scripts and source manifests. Read its local README and limitations before running anything. No model API call, cloud deployment or vulnerable upstream program is required by this release. Some acquisition steps require Internet access; larger original datasets and upstream source must be reacquired under their own terms.
+Each report folder contains its PDF, Overleaf source ZIP, and an unpacked reproduction directory with protocols, results, acquisition records and source manifests. Read its local README and limitations before running anything. No model API call or cloud deployment is required. Replays execute the pinned local code described in each report. Some acquisition steps require Internet access; larger original datasets and upstream source must be reacquired under their own terms.
 
 ## Reproduction and attribution
 
@@ -74,3 +75,5 @@ Version 24 extends the Lightfoot transaction report from three to four pages and
 Version25 adds the separately clean-replayed process-exit qualification and its limits to the Lightfoot report. The original42-member reproduction,61-member repair archive and all other13 reports remain byte-identical. The collection contains14 reports totaling60 PDF pages. P12 remains prepared and held; no external preprint-server submission occurred.
 
 Version 26 adds the [SABER judge-failure supplement](supplements/P04-SABER-judge-failure), with five mocked and six loopback HTTP controls plus a complete 716-record cohort recount. Native failure defaults can become counted justified refusals without backfill, but the selected cohort has zero explicit fallback markers and all 17 summary fields reproduce. The 756-member archive clean-replays offline. All 14 report PDFs (60 pages) and all previous reproduction files remain byte-identical; no new paper or external preprint-server submission is claimed.
+
+Version 27 adds the MandateKit usage-domain case study, source ZIP and 87-member clean replay. All previous 14 report PDFs, four technical supplements and reproduction files retain their bytes. The collection now has 15 reports totaling 64 PDF pages. No external preprint-server submission occurred; P12 remains prepared and held.

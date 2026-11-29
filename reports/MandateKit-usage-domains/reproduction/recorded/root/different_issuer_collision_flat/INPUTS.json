@@ -1,0 +1,209 @@
+{
+  "root_a": {
+    "mandate": {
+      "version": "mandatekit/v0.2",
+      "spec": "AP2-draft-2026Q2",
+      "mandate_id": "owned-root-A",
+      "subject": {
+        "agent_id": "owned-agent-A",
+        "public_key": "LQa58Ez25eLzzH4/I6UywaaHfS/xrGfU/DIIMjJbGeQ="
+      },
+      "issued_at": "2026-11-28T11:59:00Z",
+      "expires_at": "2026-11-28T13:00:00Z",
+      "constraints": {
+        "categories": [
+          "owned-test"
+        ],
+        "counterparties": {
+          "owned-resource-A": [
+            "read"
+          ]
+        },
+        "max_amount": {
+          "value": 0,
+          "currency": "USD"
+        },
+        "actions": [
+          "read"
+        ],
+        "limits": {
+          "max_uses": 10
+        },
+        "delegation": {
+          "max_depth": 1
+        }
+      }
+    },
+    "signature": {
+      "alg": "Ed25519",
+      "public_key": "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+      "value": "ycMJCR8qdCCs3LrOmlW2R4idElz+LwRaP6NEcyWfhdRJZcTOruajDP+WeCXK8IhePpng9F2PBPcGHPfRyKxhCw=="
+    }
+  },
+  "root_b": {
+    "mandate": {
+      "version": "mandatekit/v0.2",
+      "spec": "AP2-draft-2026Q2",
+      "mandate_id": "owned-root-B",
+      "subject": {
+        "agent_id": "owned-agent-B"
+      },
+      "issued_at": "2026-11-28T11:59:00Z",
+      "expires_at": "2026-11-28T13:00:00Z",
+      "constraints": {
+        "categories": [
+          "owned-test"
+        ],
+        "counterparties": {
+          "owned-resource-B": [
+            "read"
+          ]
+        },
+        "max_amount": {
+          "value": 0,
+          "currency": "USD"
+        },
+        "actions": [
+          "read"
+        ],
+        "limits": {
+          "max_uses": 1
+        }
+      }
+    },
+    "signature": {
+      "alg": "Ed25519",
+      "public_key": "W6puoiDy88KvQ4H7KD9KtOwFCKIwR+806Jpitrqtue4=",
+      "value": "obaqruT7nLUz7HxUkASAKSlXPWhDTBPWHyZutNJg8l8tP2x6zXwGPQpsg/08kcEU3cr5fCIG4shRY6hn7nn5BA=="
+    }
+  },
+  "sequence": [
+    [
+      "A",
+      {
+        "mandate": {
+          "version": "mandatekit/v0.2",
+          "spec": "AP2-draft-2026Q2",
+          "mandate_id": "owned-root-B",
+          "subject": {
+            "agent_id": "owned-child"
+          },
+          "issued_at": "2026-11-28T11:59:00Z",
+          "expires_at": "2026-11-28T13:00:00Z",
+          "constraints": {
+            "categories": [
+              "owned-test"
+            ],
+            "counterparties": {
+              "owned-resource-A": [
+                "read"
+              ]
+            },
+            "max_amount": {
+              "value": 0,
+              "currency": "USD"
+            },
+            "actions": [
+              "read"
+            ],
+            "limits": {
+              "max_uses": 10
+            },
+            "delegation": {
+              "parent": {
+                "mandate": {
+                  "version": "mandatekit/v0.2",
+                  "spec": "AP2-draft-2026Q2",
+                  "mandate_id": "owned-root-A",
+                  "subject": {
+                    "agent_id": "owned-agent-A",
+                    "public_key": "LQa58Ez25eLzzH4/I6UywaaHfS/xrGfU/DIIMjJbGeQ="
+                  },
+                  "issued_at": "2026-11-28T11:59:00Z",
+                  "expires_at": "2026-11-28T13:00:00Z",
+                  "constraints": {
+                    "categories": [
+                      "owned-test"
+                    ],
+                    "counterparties": {
+                      "owned-resource-A": [
+                        "read"
+                      ]
+                    },
+                    "max_amount": {
+                      "value": 0,
+                      "currency": "USD"
+                    },
+                    "actions": [
+                      "read"
+                    ],
+                    "limits": {
+                      "max_uses": 10
+                    },
+                    "delegation": {
+                      "max_depth": 1
+                    }
+                  }
+                },
+                "signature": {
+                  "alg": "Ed25519",
+                  "public_key": "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+                  "value": "ycMJCR8qdCCs3LrOmlW2R4idElz+LwRaP6NEcyWfhdRJZcTOruajDP+WeCXK8IhePpng9F2PBPcGHPfRyKxhCw=="
+                }
+              }
+            }
+          }
+        },
+        "signature": {
+          "alg": "Ed25519",
+          "public_key": "LQa58Ez25eLzzH4/I6UywaaHfS/xrGfU/DIIMjJbGeQ=",
+          "value": "apxdnHFOawQ0Xts6tlLlEwlsiEUGjY7cKzBFLUYMBUi4UkCjm3uhSbRw5mR6VhkqRQhW+gWxOoCOB4/XUS3DBQ=="
+        }
+      }
+    ],
+    [
+      "B",
+      {
+        "mandate": {
+          "version": "mandatekit/v0.2",
+          "spec": "AP2-draft-2026Q2",
+          "mandate_id": "owned-root-B",
+          "subject": {
+            "agent_id": "owned-agent-B"
+          },
+          "issued_at": "2026-11-28T11:59:00Z",
+          "expires_at": "2026-11-28T13:00:00Z",
+          "constraints": {
+            "categories": [
+              "owned-test"
+            ],
+            "counterparties": {
+              "owned-resource-B": [
+                "read"
+              ]
+            },
+            "max_amount": {
+              "value": 0,
+              "currency": "USD"
+            },
+            "actions": [
+              "read"
+            ],
+            "limits": {
+              "max_uses": 1
+            }
+          }
+        },
+        "signature": {
+          "alg": "Ed25519",
+          "public_key": "W6puoiDy88KvQ4H7KD9KtOwFCKIwR+806Jpitrqtue4=",
+          "value": "obaqruT7nLUz7HxUkASAKSlXPWhDTBPWHyZutNJg8l8tP2x6zXwGPQpsg/08kcEU3cr5fCIG4shRY6hn7nn5BA=="
+        }
+      }
+    ]
+  ],
+  "trusted_keys": [
+    "W6puoiDy88KvQ4H7KD9KtOwFCKIwR+806Jpitrqtue4=",
+    "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ="
+  ]
+}

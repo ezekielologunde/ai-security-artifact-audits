@@ -1,0 +1,9 @@
+{
+  "question": "Does the pinned MandateKit usage-store identity contract distinguish independently signed grants when a delegate supplies a chosen child identifier?",
+  "source_pin": "major-matters/mandatekit@fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f",
+  "status": "Source-first candidate qualification, not an established defect or field-wide novelty claim.",
+  "prior_boundary": "Swarm authority conformance already measures default SDK-generated grant-ID uniqueness and leaf revocation populations. Generic delegation, namespace collisions and stateful usage are not new mechanisms. Inspect an explicit custom-ID/store contract before proposing an adversarial chosen-ID experiment.",
+  "acquisition": "Pinned Git tree plus README, Python source/tests and licence; cap selected total3MB and file500KB; Git blob and SHA256 identities. No executable installation, service, real credential or model call.",
+  "inspection": "Trace builder/delegate mandate_id defaults and caller overrides, store key identity, ancestor recording, verifier usage reads, and documented uniqueness/trust assumptions. If custom IDs require global coordination or no conflicting guarantee applies, retain that limitation and do not manufacture an exploit from violating input assumptions.",
+  "next_gate": "Only after source review, freeze a separate native fixture design if a concrete admissible question remains. Observe signed-root distinction and unaffected independent-root authority separately from target verification. Do not equate positive signature checks with live actor authentication or proof of actual effects."
+}

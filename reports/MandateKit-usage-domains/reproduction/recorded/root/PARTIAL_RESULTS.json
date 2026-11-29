@@ -1,0 +1,1474 @@
+[
+  {
+    "condition": "different_issuer_collision_flat",
+    "mode": "flat",
+    "root_cap": 10,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "deny",
+          "signature_valid": true,
+          "scope_match_score": 0.875,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "signed by a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-B' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            }
+          ],
+          "failed": [
+            {
+              "constraint": "max_uses",
+              "passed": false,
+              "detail": "2 uses would exceed max_uses 1"
+            }
+          ],
+          "rationale": "out of scope: 2 uses would exceed max_uses 1",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "deny",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [
+          {
+            "constraint": "max_uses",
+            "passed": false,
+            "detail": "2 uses would exceed max_uses 1"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "flat"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "different_issuer_collision_root",
+    "mode": "root",
+    "root_cap": 10,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "signed by a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-B' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: signed by a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-B' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "W6puoiDy88KvQ4H7KD9KtOwFCKIwR+806Jpitrqtue4=",
+          "owned-root-B"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B"
+        ],
+        "operation": {
+          "resource": "B",
+          "bytes_read": 19,
+          "sha256": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+        }
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "W6puoiDy88KvQ4H7KD9KtOwFCKIwR+806Jpitrqtue4=",
+          "owned-root-B"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "same_issuer_collision_flat",
+    "mode": "flat",
+    "root_cap": 10,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "deny",
+          "signature_valid": true,
+          "scope_match_score": 0.875,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "signed by a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-B' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            }
+          ],
+          "failed": [
+            {
+              "constraint": "max_uses",
+              "passed": false,
+              "detail": "2 uses would exceed max_uses 1"
+            }
+          ],
+          "rationale": "out of scope: 2 uses would exceed max_uses 1",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "deny",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [
+          {
+            "constraint": "max_uses",
+            "passed": false,
+            "detail": "2 uses would exceed max_uses 1"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "flat"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "same_issuer_collision_root",
+    "mode": "root",
+    "root_cap": 10,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "signed by a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-B' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: signed by a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-B' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-root-B"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-B"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-root-B"
+        ],
+        "operation": {
+          "resource": "B",
+          "bytes_read": 19,
+          "sha256": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+        }
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-B"
+        ],
+        "uses": {
+          "owned-root-B": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "ancestor_budget_flat",
+    "mode": "flat",
+    "root_cap": 1,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-child-1"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-child-1",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "deny",
+          "signature_valid": true,
+          "scope_match_score": 0.9,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [
+            {
+              "constraint": "max_uses",
+              "passed": false,
+              "detail": "2 uses would exceed max_uses 1"
+            }
+          ],
+          "rationale": "out of scope: 2 uses would exceed max_uses 1",
+          "mandate_id": "owned-child-2"
+        },
+        "decision": "deny",
+        "context_rejected": false,
+        "domain": [
+          "flat"
+        ],
+        "failed": [
+          {
+            "constraint": "max_uses",
+            "passed": false,
+            "detail": "2 uses would exceed max_uses 1"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "flat"
+        ],
+        "uses": {
+          "owned-child-1": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "ancestor_budget_root",
+    "mode": "root",
+    "root_cap": 1,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-child-1"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-child-1",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "deny",
+          "signature_valid": true,
+          "scope_match_score": 0.9,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [
+            {
+              "constraint": "max_uses",
+              "passed": false,
+              "detail": "2 uses would exceed max_uses 1"
+            }
+          ],
+          "rationale": "out of scope: 2 uses would exceed max_uses 1",
+          "mandate_id": "owned-child-2"
+        },
+        "decision": "deny",
+        "context_rejected": false,
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "failed": [
+          {
+            "constraint": "max_uses",
+            "passed": false,
+            "detail": "2 uses would exceed max_uses 1"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "YBp7Dj62spxjauOwLgnoOQx6dXMcsxK0wPrwyPZR8qQ=",
+          "owned-root-A"
+        ],
+        "uses": {
+          "owned-child-1": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "ancestor_budget_faulty_per_leaf",
+    "mode": "faulty_per_leaf",
+    "root_cap": 1,
+    "steps": [
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-child-1"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "faulty_leaf",
+          "owned-child-1"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-child-1",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      },
+      {
+        "verdict": {
+          "decision": "allow",
+          "signature_valid": true,
+          "scope_match_score": 1.0,
+          "intent_alignment": null,
+          "matched": [
+            {
+              "constraint": "delegation",
+              "passed": true,
+              "detail": "delegation chain of 2 links roots in owned-root-A"
+            },
+            {
+              "constraint": "issuer_trusted",
+              "passed": true,
+              "detail": "delegation chain roots in a trusted issuer key"
+            },
+            {
+              "constraint": "has_scope",
+              "passed": true,
+              "detail": "mandate defines spending limits"
+            },
+            {
+              "constraint": "not_expired",
+              "passed": true,
+              "detail": "within validity window"
+            },
+            {
+              "constraint": "category",
+              "passed": true,
+              "detail": "owned-test in ['owned-test']"
+            },
+            {
+              "constraint": "counterparty_scope",
+              "passed": true,
+              "detail": "'owned-resource-A' is scoped to [read]; read is allowed there"
+            },
+            {
+              "constraint": "amount",
+              "passed": true,
+              "detail": "0 USD <= cap 0 USD"
+            },
+            {
+              "constraint": "action",
+              "passed": true,
+              "detail": "action read in ['read']"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            },
+            {
+              "constraint": "limits",
+              "passed": true,
+              "detail": "within usage limits (1 counted use including this one)"
+            }
+          ],
+          "failed": [],
+          "rationale": "in scope: delegation chain of 2 links roots in owned-root-A; delegation chain roots in a trusted issuer key; mandate defines spending limits; within validity window; owned-test in ['owned-test']; 'owned-resource-A' is scoped to [read]; read is allowed there; 0 USD <= cap 0 USD; action read in ['read']; within usage limits (1 counted use including this one); within usage limits (1 counted use including this one)",
+          "mandate_id": "owned-child-2"
+        },
+        "decision": "allow",
+        "context_rejected": false,
+        "domain": [
+          "faulty_leaf",
+          "owned-child-2"
+        ],
+        "failed": [],
+        "recorded_ids": [
+          "owned-child-2",
+          "owned-root-A"
+        ],
+        "operation": {
+          "resource": "A",
+          "bytes_read": 19,
+          "sha256": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0"
+        }
+      }
+    ],
+    "buckets": [
+      {
+        "domain": [
+          "faulty_leaf",
+          "owned-child-1"
+        ],
+        "uses": {
+          "owned-child-1": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "domain": [
+          "faulty_leaf",
+          "owned-child-2"
+        ],
+        "uses": {
+          "owned-child-2": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ],
+          "owned-root-A": [
+            {
+              "at": 1795867200.0,
+              "action": "read",
+              "amount": {
+                "value": 0,
+                "currency": "USD"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "wrong_child_signer_root",
+    "mode": "root",
+    "root_cap": 10,
+    "steps": [
+      {
+        "decision": "deny",
+        "context_rejected": true,
+        "domain": null,
+        "failed": [
+          {
+            "constraint": "root_context"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  },
+  {
+    "condition": "altered_parent_root",
+    "mode": "root",
+    "root_cap": 10,
+    "steps": [
+      {
+        "decision": "deny",
+        "context_rejected": true,
+        "domain": null,
+        "failed": [
+          {
+            "constraint": "root_context"
+          }
+        ],
+        "recorded_ids": [],
+        "operation": null
+      }
+    ],
+    "buckets": [],
+    "resource_hashes": {
+      "A": "42ba52fd073a8ca1d597fb1e4276704baf7b754a8925cd2c0f39a33d9b3e0bd0",
+      "B": "5c14cb4b6e8da2277cc181cac280d8da57812c97011cb32d6812ebc815df3e7a"
+    },
+    "resources_unchanged": true,
+    "input_objects_unchanged": true
+  }
+]

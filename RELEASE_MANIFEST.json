@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "date": "2026-11-28",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -168,6 +168,18 @@
       "clean_replay_verified": true,
       "upstream_tests_passed": 21,
       "authored_conditions": 16
+    },
+    {
+      "study": "MandateKit-usage-domains",
+      "shared_topic": "P06",
+      "report": "reports/MandateKit-usage-domains/mandate_usage_domains_case_study.pdf",
+      "pdf_sha256": "87669535e033b6e59e6f66853ac227ed304e76034b1f6ba74b2ccbbe19c05509",
+      "pages": 4,
+      "status": "Public bounded integration case-study technical preprint",
+      "archive_members": 87,
+      "clean_replay_verified": true,
+      "upstream_source_pin": "fc6a3745ef3eab5ee1e8842f275a5666cf9ffc4f",
+      "field_wide_novelty_established": false
     }
   ],
   "technical_supplements": [
@@ -249,5 +261,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "SABER judge-failure reproducibility supplement; no paper revised"
+  "latest_addition": "MandateKit custom-ID/shared-usage-state case study and clean replay"
 }

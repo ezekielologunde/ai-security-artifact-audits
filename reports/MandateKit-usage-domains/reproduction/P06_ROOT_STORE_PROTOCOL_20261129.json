@@ -1,0 +1,19 @@
+{
+  "question": "Does per-validated-root usage-state selection preserve independent grant availability without bypassing ancestor budgets?",
+  "design": "Post-discovery development comparator at the existing pinned MandateKit source. No held-out improvement or new namespace principle claim. Fresh stores, fixed inert keys/time and authored resource reads. Native verification and ancestor record_use remain unchanged.",
+  "root_domain": "Use pinned native private _walk_chain to check signatures, signer-parent linkage and attenuation, then require its root signer in pinned trusted keys. Select a store by (root signer public key, root mandate ID); native verify subsequently checks full time/transaction/usage constraints. Copy envelope and transaction, dispatch only on native allow, and record that same snapshot after the authored operation. No caller-supplied domain label is accepted.",
+  "conditions": [
+    "different_issuer_collision_flat",
+    "different_issuer_collision_root",
+    "same_issuer_collision_flat",
+    "same_issuer_collision_root",
+    "ancestor_budget_flat",
+    "ancestor_budget_root",
+    "ancestor_budget_faulty_per_leaf",
+    "wrong_child_signer_root",
+    "altered_parent_root"
+  ],
+  "predictions": "Flat state reproduces independent-B denial for both issuer arrangements; root-domain state preserves B. Flat and root-domain stores enforce rootA max_uses1 across two distinct children; deliberately faulty per-leaf isolation allows both and is rejected as a mitigation. Invalid-chain controls cause no operation/use write and no root-domain bucket creation.",
+  "reference": "Record exact signed inputs, domain labels, native decisions/reasons, operation-read receipts and complete per-bucket counters. Distinguish dispatched reads from separate integrity observer reads. Preserve all25 upstream input hashes and both protocols. One execution percondition; injected per-leaf policy is an authored negative control, not an upstream vulnerability.",
+  "limits": "Pinned private API prototype, no production adapter claim. No shared-root issuer budget policy, counter migration, distributed concurrency, atomic action/accounting, restart persistence, revocation freshness, real actor authentication or OS file isolation. Existing broad P06 question not fully solved. No model, network, funds or external account action."
+}

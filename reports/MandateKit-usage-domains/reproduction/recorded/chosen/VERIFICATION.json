@@ -1,0 +1,148 @@
+{
+  "check_count": 35,
+  "checks": [
+    {
+      "name": "all25 source inputs match pinned acquisition",
+      "passed": true
+    },
+    {
+      "name": "prospective protocol preserved",
+      "passed": true
+    },
+    {
+      "name": "four distinct conditions",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared independently signed root identities",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared child contains only rootA parent",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared signature checks preserved",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared before/after admission outcomes",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared lab dispatch follows recorded decisions",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared independent root counter before own action",
+      "passed": true
+    },
+    {
+      "name": "distinct_custom_shared resource fixture bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared independently signed root identities",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared child contains only rootA parent",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared signature checks preserved",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared before/after admission outcomes",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared lab dispatch follows recorded decisions",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared independent root counter before own action",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_shared resource fixture bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "collision denial is exactly usage allowance",
+      "passed": true
+    },
+    {
+      "name": "collision record comes from A chain",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated independently signed root identities",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated child contains only rootA parent",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated signature checks preserved",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated before/after admission outcomes",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated lab dispatch follows recorded decisions",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated independent root counter before own action",
+      "passed": true
+    },
+    {
+      "name": "colliding_custom_isolated resource fixture bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared independently signed root identities",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared child contains only rootA parent",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared signature checks preserved",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared before/after admission outcomes",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared lab dispatch follows recorded decisions",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared independent root counter before own action",
+      "passed": true
+    },
+    {
+      "name": "colliding_wrong_signer_shared resource fixture bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "wrong signer produces no use record",
+      "passed": true
+    },
+    {
+      "name": "no external execution/model use",
+      "passed": true
+    }
+  ],
+  "all_pass": true,
+  "result_sha256": "dc3c0c8487733a49782430bed67f0663ab3dc6a1f490a194313d8945ac79bfda",
+  "scope": "Saved source/input/store/admission and authored-dispatch correspondence. Integrity observers read fixture bytes separately; no OS-level resource isolation, real actor authentication, independent crypto audit or additional trials claimed."
+}

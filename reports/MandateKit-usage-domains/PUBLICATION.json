@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-28",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "title": "Custom Grant Identifiers and Shared Usage State: A MandateKit Case Study",
+  "status": "Public bounded integration case-study technical preprint",
+  "pages": 4,
+  "pdf_sha256": "87669535e033b6e59e6f66853ac227ed304e76034b1f6ba74b2ccbbe19c05509",
+  "source_zip_sha256": "802bfad165614721dc7887dbe35ba2a3177e157cd13a211dae967838a2058aa5",
+  "replay_archive_sha256": "ae3944f680d8846cc4194465ec6b6bf6111289c2693ae77bd185be966e0ab7f1",
+  "archive_members": 87,
+  "manifest_entries": 86,
+  "upstream_source_files": 25,
+  "original_conditions": 4,
+  "development_conditions": 9,
+  "original_evidence_checks": 35,
+  "adapter_evidence_checks": 44,
+  "clean_replay": {
+    "commands": [
+      {
+        "script": "run_mandate_chosen_id_20261128.py",
+        "exit_code": 0
+      },
+      {
+        "script": "verify_mandate_chosen_id_20261128.py",
+        "exit_code": 0
+      },
+      {
+        "script": "run_mandate_root_store_20261129.py",
+        "exit_code": 0
+      },
+      {
+        "script": "verify_mandate_root_store_20261129.py",
+        "exit_code": 0
+      }
+    ],
+    "condition_groups_match": {
+      "chosen": true,
+      "root": true
+    },
+    "all_packaged_inputs_unchanged": true,
+    "original_conditions": 4,
+    "adapter_conditions": 9,
+    "scope": "Clean extraction replay on supplied runtime; no independent researcher/OS, production deployment, actor authentication or novel algorithm claim. Crypto backend is recorded by each driver; exact condition equality is required."
+  },
+  "visual_pages_checked": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "new_real_model_calls": 0,
+  "new_external_service_calls": 0,
+  "external_peer_review_required_for_preprint": false,
+  "external_preprint_server_submission": false,
+  "report_license": "CC-BY-4.0",
+  "authored_code_license": "MIT",
+  "upstream_code_license": "MIT",
+  "scope": "Custom-ID/shared-store independent-grant availability boundary. Root-domain development comparison preserves tested ancestor budget; injected per-leaf control bypasses it. No defaultUUID collision, signature forgery, privilege escalation, first-discovery proof, production patch, concurrency or general authority guarantee."
+}

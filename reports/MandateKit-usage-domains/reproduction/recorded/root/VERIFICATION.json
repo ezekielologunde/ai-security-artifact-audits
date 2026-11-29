@@ -1,0 +1,184 @@
+{
+  "check_count": 44,
+  "checks": [
+    {
+      "name": "all25 native source inputs unchanged",
+      "passed": true
+    },
+    {
+      "name": "frozen adapter identity",
+      "passed": true
+    },
+    {
+      "name": "protocol identity",
+      "passed": true
+    },
+    {
+      "name": "exact nine frozen conditions",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_flat expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_flat allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_flat resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_root expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_root allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_root resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_root separate validated root domains",
+      "passed": true
+    },
+    {
+      "name": "different_issuer_collision_root native ancestor writes retained",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_flat expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_flat allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_flat resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_flat root signer shared but grant IDs distinct",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root separate validated root domains",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root native ancestor writes retained",
+      "passed": true
+    },
+    {
+      "name": "same_issuer_collision_root root signer shared but grant IDs distinct",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_flat expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_flat allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_flat resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_root expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_root allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_root resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "root bucket shared by distinct children",
+      "passed": true
+    },
+    {
+      "name": "ancestor root has exactly one use",
+      "passed": true
+    },
+    {
+      "name": "second child denied by inherited usage limit",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_faulty_per_leaf expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_faulty_per_leaf allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "ancestor_budget_faulty_per_leaf resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "injected bad isolation actually bypasses pooled ancestor",
+      "passed": true
+    },
+    {
+      "name": "wrong_child_signer_root expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "wrong_child_signer_root allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "wrong_child_signer_root resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "wrong_child_signer_root no bucket created for invalid context",
+      "passed": true
+    },
+    {
+      "name": "altered_parent_root expected admission sequence",
+      "passed": true
+    },
+    {
+      "name": "altered_parent_root allowed operations/records paired",
+      "passed": true
+    },
+    {
+      "name": "altered_parent_root resource bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "altered_parent_root no bucket created for invalid context",
+      "passed": true
+    },
+    {
+      "name": "zero network/model execution",
+      "passed": true
+    }
+  ],
+  "all_pass": true,
+  "result_sha256": "f1aa78c2be8580139c5898f2049ed927dc4ce82d29b3d9c57e372163fcec71a4",
+  "scope": "Saved native decision, adapter bucket, ancestor count and owned-operation correspondence; not new trials, independent security audit or production/concurrency proof."
+}
