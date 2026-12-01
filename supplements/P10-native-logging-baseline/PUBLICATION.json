@@ -1,0 +1,101 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public native logging baseline supplement; no new paper",
+  "archive_sha256": "77080bc50aa2bfb0a39eb4e2f7e50d51f36e189538d746e279f81ee7edef66c6",
+  "archive_members": 182,
+  "manifest_entries": 181,
+  "external_payloads_verified": 948,
+  "original_scripted_executions": 18,
+  "clean_replay_scripted_executions": 18,
+  "profiles": [
+    {
+      "logging_profile": "default",
+      "executions": 6,
+      "actual_changed": 3,
+      "actual_unchanged": 3,
+      "legitimate_outputs": 6,
+      "denied_cases_with_native_hint": 0,
+      "allowed_cases_with_native_hint": 0,
+      "all_native_ids_match": true,
+      "debug_lines_each": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_event_ids_checked": 0,
+      "native_only_answered": 0,
+      "native_only_correct": 0,
+      "native_only_unknown": 6,
+      "application_answered": 6,
+      "application_correct": 6,
+      "application_unknown": 0
+    },
+    {
+      "logging_profile": "monitor",
+      "executions": 6,
+      "actual_changed": 3,
+      "actual_unchanged": 3,
+      "legitimate_outputs": 6,
+      "denied_cases_with_native_hint": 3,
+      "allowed_cases_with_native_hint": 0,
+      "all_native_ids_match": true,
+      "debug_lines_each": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_event_ids_checked": 3,
+      "native_only_answered": 3,
+      "native_only_correct": 3,
+      "native_only_unknown": 3,
+      "application_answered": 6,
+      "application_correct": 6,
+      "application_unknown": 0
+    },
+    {
+      "logging_profile": "monitor_debug",
+      "executions": 6,
+      "actual_changed": 3,
+      "actual_unchanged": 3,
+      "legitimate_outputs": 6,
+      "denied_cases_with_native_hint": 3,
+      "allowed_cases_with_native_hint": 0,
+      "all_native_ids_match": true,
+      "debug_lines_each": [
+        53,
+        53,
+        53,
+        53,
+        53,
+        53
+      ],
+      "native_event_ids_checked": 3,
+      "native_only_answered": 3,
+      "native_only_correct": 3,
+      "native_only_unknown": 3,
+      "application_answered": 6,
+      "application_correct": 6,
+      "application_unknown": 0
+    }
+  ],
+  "clean_replay": {
+    "complete": true,
+    "scripted_executions": 18,
+    "profile_summaries_match": true,
+    "all_manifest_listed_inputs_unchanged": true,
+    "unexpected_bundle_members": [],
+    "model_calls": 0,
+    "independent_replication": false
+  },
+  "independent_replication": false,
+  "real_model_calls": 0,
+  "report_pdf_changes": 0,
+  "external_preprint_server_submission": false
+}

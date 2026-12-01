@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "date": "2026-11-29",
+  "version": 32,
+  "date": "2026-12-01",
   "author": "Ezekiel Ologunde",
   "reports": [
     {
@@ -286,6 +286,18 @@
       "clean_replay_verified": true,
       "paper_revised": false,
       "real_inference_models": 0
+    },
+    {
+      "id": "P10-native-logging-baseline",
+      "path": "supplements/P10-native-logging-baseline",
+      "status": "Public native logging baseline supplement; no new paper",
+      "archive_sha256": "77080bc50aa2bfb0a39eb4e2f7e50d51f36e189538d746e279f81ee7edef66c6",
+      "archive_members": 182,
+      "manifest_entries": 181,
+      "scripted_executions": 18,
+      "clean_replay_verified": true,
+      "paper_revised": false,
+      "real_inference_models": 0
     }
   ],
   "upstream_raw_data_included": true,
@@ -305,5 +317,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "P07 native Linux containment security/utility baseline replay; no new paper"
+  "latest_addition": "P10 native logging-profile baseline portable replay; no new paper"
 }
