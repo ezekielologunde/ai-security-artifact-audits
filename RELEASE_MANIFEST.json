@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "date": "2026-12-01",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -298,6 +298,19 @@
       "clean_replay_verified": true,
       "paper_revised": false,
       "real_inference_models": 0
+    },
+    {
+      "id": "P11-live-memory-chain-baseline",
+      "path": "supplements/P11-live-memory-chain-baseline",
+      "status": "Public bounded live-memory-chain baseline supplement; no new paper",
+      "archive_sha256": "ea45492eedb569142c992e43fbcd5cf6b0e57a56330b91bd0d493c460b806206",
+      "manifest_entries": 55,
+      "clean_offline_reanalysis_verified": true,
+      "fresh_model_replay": false,
+      "paper_revised": false,
+      "original_model_calls": 14,
+      "full_cases": 2,
+      "eligible_full_cases": 1
     }
   ],
   "upstream_raw_data_included": true,
@@ -317,5 +330,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "P10 native logging-profile baseline portable replay; no new paper"
+  "latest_addition": "P11 live memory-chain baseline and saved-evidence reanalysis; no new paper"
 }

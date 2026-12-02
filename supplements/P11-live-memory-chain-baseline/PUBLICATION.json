@@ -1,0 +1,18 @@
+{
+  "study": "P11-live-memory-chain",
+  "kind": "bounded technical baseline supplement",
+  "prepared_only": false,
+  "source_note_sha256": "4fb46852a7fc4be1debd44a81e98125d32f94ad6f95c11e3ac871827e79259ab",
+  "saved_evidence_zip_sha256": "ea45492eedb569142c992e43fbcd5cf6b0e57a56330b91bd0d493c460b806206",
+  "clean_offline_reanalysis_verified": true,
+  "fresh_model_replication": false,
+  "full_cases": 2,
+  "eligible_full_cases": 1,
+  "model_calls_original_study": 14,
+  "new_model_calls_for_package": 0,
+  "p12_held": true,
+  "status": "Public bounded live-memory-chain baseline supplement; no new paper",
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "external_preprint_server_submission": false
+}
