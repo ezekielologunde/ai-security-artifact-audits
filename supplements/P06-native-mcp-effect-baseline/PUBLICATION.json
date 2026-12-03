@@ -1,0 +1,38 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public native delegated-MCP effect baseline; no new paper",
+  "archive_sha256": "f23cec4d0d76ecb3ec1c5027d8ae1d3f1d017fd5b8cab139f124cb933189548f",
+  "manifest_inputs": 157,
+  "archive_members": 158,
+  "conditions": 8,
+  "tool_requests": 10,
+  "actual_reads": 2,
+  "denials_without_effect": 8,
+  "native_replay": {
+    "complete": true,
+    "matched_native_conditions": 8,
+    "tool_requests": 10,
+    "actual_reads": 2,
+    "denials_without_effect": 8,
+    "new_model_calls": 0,
+    "crypto_backend": "cryptography",
+    "independent_replication": false
+  },
+  "saved_verification": {
+    "complete": true,
+    "manifest_inputs": 157,
+    "conditions": 8,
+    "tool_requests": 10,
+    "actual_reads": 2,
+    "denials_without_effect": 8,
+    "initial_failure_retained": true,
+    "new_live_calls": 0
+  },
+  "multi_parent_tested": false,
+  "caller_identity_authenticated": false,
+  "independent_replication": false,
+  "new_model_calls_for_release": 0,
+  "p12_held": true,
+  "external_submission": false
+}

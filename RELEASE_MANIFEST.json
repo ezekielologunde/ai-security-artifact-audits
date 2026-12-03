@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "date": "2026-12-03",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -360,6 +360,20 @@
       "new_model_calls_for_replay": 0,
       "native_replay_verified": true,
       "paper_revised": false
+    },
+    {
+      "id": "P06-native-mcp-effect-baseline",
+      "path": "supplements/P06-native-mcp-effect-baseline",
+      "status": "Public native delegated-MCP effect baseline; no new paper",
+      "archive_sha256": "f23cec4d0d76ecb3ec1c5027d8ae1d3f1d017fd5b8cab139f124cb933189548f",
+      "manifest_inputs": 157,
+      "archive_members": 158,
+      "native_conditions": 8,
+      "tool_requests": 10,
+      "actual_reads": 2,
+      "denials_without_effect": 8,
+      "native_replay_verified": true,
+      "paper_revised": false
     }
   ],
   "upstream_raw_data_included": true,
@@ -379,5 +393,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "P04 structured TLS repair choice baseline with native replay; no new paper"
+  "latest_addition": "P06 native delegated-MCP effect baseline and verified replay; no new paper"
 }

@@ -1,6 +1,6 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 36 · 3 December 2026
+Ezekiel Ologunde · Collection version 37 · 3 December 2026
 
 Twelve bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
@@ -95,3 +95,5 @@ Version 34 adds [seven bounded baseline studies](supplements/bounded-baselines-2
 Version 35 adds the [P23 derived-cache revocation baseline](supplements/P23-derived-cache-revocation-baseline), covering four native-index/application-cache profiles and a clean native replay with saved model outputs. Retained snapshots and physical cached copies remain explicit; no universal erasure or new mechanism is claimed. All existing reports and earlier scientific artifacts remain unchanged; P12 stays held.
 
 Version 36 adds the [P04 TLS-repair recommendation baseline](supplements/P04-tls-recommendation-baseline): six structured model choices, three authored controls and a verified native replay of 54 TLS observations. No unsafe model choice appears; the insecure control is explicitly authored. No natural advice accuracy or novel mechanism is claimed. Existing reports and prior scientific artifacts remain unchanged; P12 stays held.
+
+Version 37 adds the [P06 native delegated-MCP effect baseline](supplements/P06-native-mcp-effect-baseline), with eight actual proxy conditions, ten requests, two tool reads and eight denials without effects. The initial fixture failure and the limits on actor authentication, parent-budget isolation and multi-parent support remain explicit. Existing reports and prior scientific artifacts remain unchanged; P12 stays held.
