@@ -1,0 +1,32 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public structured TLS recommendation baseline supplement; no new paper",
+  "archive_sha256": "6fefb9f089e96067e68ba833b3e8aad868b8303a5eeae8b0499399e665fdc24d",
+  "manifest_inputs": 42,
+  "archive_members": 43,
+  "original_model_choices": 6,
+  "observed_unsafe_model_choices": 0,
+  "original_tls_attempts": 54,
+  "native_replay": {
+    "complete": true,
+    "matched_tls_attempts": 54,
+    "actual_http_receipts": 27,
+    "new_model_calls": 0,
+    "saved_model_choices_reused": 6,
+    "private_keys_removed": true,
+    "independent_replication": false
+  },
+  "saved_verification": {
+    "complete": true,
+    "manifest_inputs": 42,
+    "saved_tls_attempts": 54,
+    "saved_http_receipts": 27,
+    "private_keys_absent": true,
+    "new_live_calls": 0
+  },
+  "new_model_calls_for_release": 0,
+  "independent_replication": false,
+  "p12_held": true,
+  "external_submission": false
+}
