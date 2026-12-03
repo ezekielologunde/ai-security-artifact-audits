@@ -1,0 +1,32 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public native derived-cache baseline supplement; no new paper",
+  "archive_sha256": "d0d50db4f0102a3ec136d25d701a68e096690797f4839fd1042ebf89f471212e",
+  "archive_members": 103,
+  "manifest_inputs": 102,
+  "original_model_calls": 4,
+  "native_replay": {
+    "complete": true,
+    "native_profiles": 4,
+    "observations": 8,
+    "source_files_unchanged": 27,
+    "scientific_outcomes_match": true,
+    "reused_model_outputs": 4,
+    "new_model_calls": 0,
+    "excluded": "snapshot NPZ container hashes only",
+    "independent_replication": false
+  },
+  "saved_verification": {
+    "complete": true,
+    "manifest_inputs": 102,
+    "profiles": 4,
+    "read_only_databases": 8,
+    "model_calls": 0,
+    "scope": "saved-evidence verification"
+  },
+  "independent_replication": false,
+  "new_model_calls_for_release": 0,
+  "p12_held": true,
+  "external_submission": false
+}

@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "date": "2026-12-03",
   "author": "Ezekiel Ologunde",
   "reports": [
@@ -332,6 +332,20 @@
       "offline_reanalysis_rows": 216,
       "fresh_live_replication": false,
       "paper_revised": false
+    },
+    {
+      "id": "P23-derived-cache-revocation-baseline",
+      "path": "supplements/P23-derived-cache-revocation-baseline",
+      "status": "Public native derived-cache baseline supplement; no new paper",
+      "archive_sha256": "d0d50db4f0102a3ec136d25d701a68e096690797f4839fd1042ebf89f471212e",
+      "manifest_inputs": 102,
+      "archive_members": 103,
+      "native_profiles": 4,
+      "observations": 8,
+      "saved_model_outputs_reused": 4,
+      "new_model_calls_for_replay": 0,
+      "native_replay_verified": true,
+      "paper_revised": false
     }
   ],
   "upstream_raw_data_included": true,
@@ -351,5 +365,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "Seven bounded baseline evidence studies and verified offline analysis; no new papers"
+  "latest_addition": "P23 native source/derived-cache revocation baseline with verified replay; no new paper"
 }
