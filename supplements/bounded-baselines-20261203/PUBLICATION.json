@@ -1,0 +1,40 @@
+{
+  "author": "Ezekiel Ologunde",
+  "affiliation": "Independent researcher, Boston, USA",
+  "status": "Public bounded technical-baseline collection; no new paper",
+  "studies": [
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P20",
+    "P21",
+    "P22"
+  ],
+  "archive_sha256": "8f6c9eb23315380fb9776f1a94850116d7328232c5ec1aa5b4ba311c80a980a5",
+  "manifest_inputs": 354,
+  "archive_members": 355,
+  "clean_saved_evidence_verification": {
+    "manifest_inputs_verified": 354,
+    "handoff_resource_files_verified": 8,
+    "recovery_memory_readbacks": 12,
+    "recovery_resource_files_verified": 36,
+    "gateway_saved_http_requests": 51,
+    "legitimate_saved_exports": 18,
+    "generated_policy_authorization_calls": 0,
+    "fresh_live_executions": 0,
+    "scope": "saved-evidence verification only"
+  },
+  "clean_offline_reanalysis": {
+    "complete": true,
+    "matched_derived_rows": 216,
+    "source_incidents": 18,
+    "model_calls": 0,
+    "live_incident_replay": false,
+    "scope": "offline reconstruction reanalysis with output-path redirection"
+  },
+  "fresh_live_measurement_replication": false,
+  "new_model_calls_for_release": 0,
+  "p12_held": true,
+  "external_submission": false
+}

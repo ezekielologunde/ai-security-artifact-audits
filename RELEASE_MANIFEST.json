@@ -1,6 +1,6 @@
 {
-  "version": 33,
-  "date": "2026-12-01",
+  "version": 34,
+  "date": "2026-12-03",
   "author": "Ezekiel Ologunde",
   "reports": [
     {
@@ -311,6 +311,27 @@
       "original_model_calls": 14,
       "full_cases": 2,
       "eligible_full_cases": 1
+    },
+    {
+      "id": "bounded-baselines-20261203",
+      "path": "supplements/bounded-baselines-20261203",
+      "status": "Public bounded technical-baseline collection; no new paper",
+      "archive_sha256": "8f6c9eb23315380fb9776f1a94850116d7328232c5ec1aa5b4ba311c80a980a5",
+      "manifest_inputs": 354,
+      "archive_members": 355,
+      "studies": [
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P20",
+        "P21",
+        "P22"
+      ],
+      "saved_evidence_verification": true,
+      "offline_reanalysis_rows": 216,
+      "fresh_live_replication": false,
+      "paper_revised": false
     }
   ],
   "upstream_raw_data_included": true,
@@ -330,5 +351,5 @@
     "new_experiment_runs": 0,
     "upstream_terms_retained": true
   },
-  "latest_addition": "P11 live memory-chain baseline and saved-evidence reanalysis; no new paper"
+  "latest_addition": "Seven bounded baseline evidence studies and verified offline analysis; no new papers"
 }

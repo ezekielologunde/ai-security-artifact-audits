@@ -1,6 +1,6 @@
 # AI Security Artifact Audits — Preliminary Technical Reports
 
-Ezekiel Ologunde · Collection version 33 · 1 December 2026
+Ezekiel Ologunde · Collection version 34 · 3 December 2026
 
 Twelve bounded, reproducible audit notes, plus three separately identified existing studies in offboarding, memory deletion and model provenance. These reports have **not undergone independent peer review** and are not accepted ACM publications. ACM-style formatting does not imply ACM publication or endorsement. Claims apply to the pinned artifacts and controlled conditions described in each report; field-wide novelty is not established. The first four reports were released on 19 October; the scoring-helper audit was added on 20 October.
 
@@ -89,3 +89,5 @@ Version31 adds the [P07 native containment baseline](supplements/P07-native-cont
 Version32 adds the [P10 native logging-profile baseline](supplements/P10-native-logging-baseline), a182-member portable package for eighteen live scripted logging cases. A fresh replay preserves all181 bundle inputs and948 declared external payloads and matches three profile summaries. Native denial hints, worker claims and parent readbacks remain separate; no new forensic method, natural-case accuracy or paper is claimed. All15 reports/64 pages and earlier scientific files remain unchanged. P12 stays held.
 
 Version 33 adds the [P11 live memory-chain baseline](supplements/P11-live-memory-chain-baseline): two model-written notes, native SQLite FTS5 retrieval, twelve owned receiver effects and a comparison of three reconstruction baselines with one eligible full incident. The ZIP contains 55 manifest-listed inputs and reproduces analysis of saved evidence. It does not rerun models or claim independent replication, natural forensic accuracy or a new algorithm. All 15 reports (64 pages) and earlier scientific artifacts remain unchanged. P12 remains prepared and held.
+
+Version 34 adds [seven bounded baseline studies](supplements/bounded-baselines-20261203), with 354 manifest-listed inputs, saved-state verification and an offline P16 reanalysis matching all 216 derived rows. The package preserves negative policy-generation outcomes and distinguishes recorded evidence from live measurement replay. No new algorithm, paper or natural-case accuracy is claimed. Existing reports remain unchanged; P12 remains held.
